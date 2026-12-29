@@ -1,5 +1,9 @@
 # boost-x-daily-20261229-2000-entry
 
+[![make.fun](https://make.fun/badge/boost-x-daily-20261229-2000.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261229-2000/jimmyta0899/boost-x-daily-20261229-2000-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261229-2000/jimmyta0899/boost-x-daily-20261229-2000-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261229-2000)
+
 Entry for the make.fun bounty
 [boost-x-daily-20261229-2000](https://make.fun/bounty/boost-x-daily-20261229-2000):
 four quote posts on X from @TooSapphire, each quoting and liking a
